@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name         右クリ出兵 Y鯖用 スマホ対応版
-// @name         右クリ出兵 Y鯖用 スマホ対応版
-// @version      20261208.4
-// @description  Y鯖向け右クリ・タップ出兵、勝率・スキル・速度順・行軍帰還表示 20261208.4
+// @namespace    MapTroopTool
+// @version      20261208.5
+// @description  Y鯖向け右クリ・タップ出兵、勝率・スキル・速度順・行軍帰還表示 20261208.5
 // @match        https://*.mbga-platform.jp/*
 // @require      https://code.jquery.com/jquery-3.1.1.min.js
 // @run-at       document-idle
